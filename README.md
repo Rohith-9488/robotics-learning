@@ -13,3 +13,9 @@ python3 brain.py    (terminal 2)
 
 ## Currently Learning
 ROS 2, SLAM, Nav2, Python, C++
+
+## Practice: Nav2 + SLAM Simulation (ROS 2 Lyrical)
+- Ran the ready-made Nav2 TurtleBot3 demo with SLAM in Gazebo
+- Sent navigation goals from the terminal
+- Viewed the TF tree (map -> odom -> base -> sensors)
+- [Demo video](PASTE_LINK_HERE)
